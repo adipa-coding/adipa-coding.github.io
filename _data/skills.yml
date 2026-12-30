@@ -1,0 +1,35 @@
+# Edit your skills here — add, rename, or remove categories freely!
+- category: "Languages"
+  items:
+    - Python
+    - Java
+    - SQL
+    - R
+    - JavaScript
+    - C
+    - C#
+    - HTML & CSS
+
+- category: "Databases & Data"
+  items:
+    - MySQL
+    - PostgreSQL
+    - MS SQL Server (MSSQL)
+    - SQLite
+    - MongoDB (NoSQL)
+    - ER Modeling & Normalization
+    - Pandas & NumPy
+    - Data Wrangling
+    - JSON
+    - Data Quality Assurance
+
+- category: "Frameworks & Tools"
+  items:
+    - Spring Boot
+    - Next.js
+    - React.js
+    - R Shiny
+    - Jekyll
+    - Git & GitHub
+    - VS Code
+    - Linux / CLI

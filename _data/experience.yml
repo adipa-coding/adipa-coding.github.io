@@ -1,0 +1,30 @@
+# Edit your work experience and education here!
+work:
+  - role: "Associate – Data Servicer"
+    company: "Apeiro BPO"
+    period: "Apr 2024 – Sep 2024"
+    location: "Ambalangoda, Sri Lanka (Onsite)"
+    logo: "/assets/images/apeiro-logo.png"
+    highlights:
+      - "Digitized scanned physical books into structured plain-text formats from OCR output by applying a strict 20+ rule formatting specification."
+      - "Performed quality assurance (QA) reviews to verify text accuracy, punctuation, spacing, and structural consistency across assigned batches."
+      - "Followed standardized document-processing workflows to deliver clean, consistently formatted datasets on schedule."
+
+education:
+  - degree: "ICT Technician (ICTT) NVQ Level 4"
+    school: "technical College Balapitiya"
+    period: "Aug 2023 – Feb 2024"
+    logo: "/assets/images/teclogo.png"
+    details: "Covered programming fundamentals, OOP, databases, networking, software engineering, web engineering, and a final IT project. GPA: 3.75 / 4.00."
+  - degree: "Diploma in Information Technology"
+    school: "IMBS Green Campus"
+    period: "2024 – 2025"
+    logo: "/assets/images/imbs-logo.png"
+    details: "Covered programming fundamentals, OOP, databases, networking, software engineering, web engineering, and a final IT project. GPA: 3.75 / 4.00."
+  - degree: "B.Sc. (Hons) in Information Technology specializing in Data Science"
+    school: "Sri Lanka Institute of Information Technology (SLIIT)"
+    period: "2024 – Present"
+    logo: "/assets/images/sliit-logo.png"
+    details: "Core coursework in Data Science, Databases, Data Structures & Algorithms (DSA), and Object-Oriented Programming (OOP)."
+  
+

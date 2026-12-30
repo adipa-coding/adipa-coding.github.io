@@ -1,0 +1,39 @@
+---
+layout: default
+---
+<article class="project-article">
+  <header class="page-header">
+    <a class="back-link" href="{{ '/projects/' | relative_url }}">← Back to Projects</a>
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}
+      <p class="page-subtitle">{{ page.summary }}</p>
+    {% endif %}
+    <div class="project-meta-bar">
+      {% if page.tech %}
+        <div class="tags-inline">
+          {% for item in page.tech %}
+            <span class="tag">{{ item }}</span>
+          {% endfor %}
+        </div>
+      {% endif %}
+      <div class="project-links">
+        {% if page.repo and page.repo != "" %}
+          <a class="btn btn-outline btn-sm" href="{{ page.repo }}" target="_blank" rel="noopener">Source Code</a>
+        {% endif %}
+        {% if page.live_url and page.live_url != "" %}
+          <a class="btn btn-primary btn-sm" href="{{ page.live_url }}" target="_blank" rel="noopener">Live Demo ↗</a>
+        {% endif %}
+      </div>
+    </div>
+  </header>
+
+  {% if page.image %}
+    <div class="project-hero-image">
+      <img src="{{ page.image | relative_url }}" alt="{{ page.title }}">
+    </div>
+  {% endif %}
+
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>

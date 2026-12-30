@@ -1,0 +1,58 @@
+# Site settings — edit these with your own details!
+title: "Adipa"
+tagline: "Developer, Builder & Curious Mind"
+description: "The web around me. Welcome to my portfolio, projects, notes, and interests."
+url: "https://adipa-coding.github.io"
+baseurl: "" # Leave empty for username.github.io sites
+
+author:
+  name: "Adipa Udayanga"
+  role: "Software Developer, Data Engineer" # Change this to your role or "CS Student", etc.
+  location: "Colombo, Sri Lanka"
+  phone: "+94769714006"
+  email: "adipaudayanga123@gmail.com"
+  github: "adipa-coding"
+  linkedin: "adipa-udayanga-32172527a" # Add your LinkedIn username (e.g. "your-name") or leave blank
+  twitter: "AdipaIsHere"  # Optional
+
+# Collections (lets each project have its own page!)
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+# Default layouts
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+
+# Build settings
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+
+# Plugins supported natively by GitHub Pages
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Files to exclude from the built website
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - .gitignore
+  - vendor/
+  - assets/cv-template.html

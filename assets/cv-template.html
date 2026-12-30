@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Adipa Udayanga - CV</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 10.5mm 14mm 10.5mm 14mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", "Inter", system-ui, -apple-system, Arial, sans-serif;
+      color: #0f172a;
+      background: #ffffff;
+      font-size: 9.2pt;
+      line-height: 1.42;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a {
+      color: #1e40af;
+      text-decoration: none;
+    }
+
+    /* Header */
+    .header {
+      border-bottom: 2.5px solid #1e3a8a;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+
+    .name {
+      font-size: 21.5pt;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: #0f172a;
+      line-height: 1.1;
+    }
+
+    .headline {
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: #1e3a8a;
+      margin-top: 2px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3px 12px;
+      margin-top: 6px;
+      font-size: 8.5pt;
+      color: #334155;
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .sep {
+      color: #94a3b8;
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 10px;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      font-size: 9.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #1e3a8a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+    }
+
+    .summary {
+      color: #334155;
+      font-size: 9.1pt;
+      line-height: 1.45;
+    }
+
+    /* Entries */
+    .entry {
+      margin-bottom: 7px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .entry-title {
+      font-size: 10pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .entry-org {
+      font-weight: 600;
+      color: #334155;
+    }
+
+    .entry-date {
+      font-size: 8.7pt;
+      font-weight: 600;
+      color: #475569;
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      font-size: 8.8pt;
+      color: #64748b;
+      margin-top: 1px;
+    }
+
+    ul.bullets {
+      margin-top: 4px;
+      padding-left: 16px;
+      color: #334155;
+    }
+
+    ul.bullets li {
+      margin-bottom: 2.5px;
+      font-size: 9.25pt;
+    }
+
+    /* Education with Logos */
+    .edu-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      margin-bottom: 8px;
+    }
+
+    .edu-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .edu-logo-box {
+      width: 82px;
+      height: 36px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #e2e8f0;
+      border-radius: 5px;
+      padding: 3px 5px;
+      background: #ffffff;
+      margin-top: 2px;
+    }
+
+    .edu-logo-box img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .edu-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .edu-details {
+      font-size: 9.1pt;
+      color: #334155;
+      margin-top: 2px;
+    }
+
+    .gpa-badge {
+      display: inline-block;
+      margin-top: 3px;
+      font-size: 8.3pt;
+      font-weight: 700;
+      color: #065f46;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-radius: 4px;
+      padding: 1px 6px;
+    }
+
+    /* Projects */
+    .project-meta {
+      font-size: 8.5pt;
+      color: #475569;
+      margin-top: 1px;
+    }
+
+    /* Skills */
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9.2pt;
+    }
+
+    .skills-table td {
+      padding: 2.5px 0;
+      vertical-align: top;
+    }
+
+    .skill-cat {
+      width: 150px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .skill-list {
+      color: #334155;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="name">Adipa Udayanga</div>
+    <div class="headline">Data Science Undergraduate · Aspiring Data Analyst &amp; Data Engineer</div>
+    <div class="contact-row">
+      <span class="contact-item">Colombo, Sri Lanka</span>
+      <span class="sep">|</span>
+      <span class="contact-item"><a href="tel:+94769714006">+94 76 971 4006</a></span>
+      <span class="sep">|</span>
+      <span class="contact-item"><a href="mailto:adipaudayanga123@gmail.com">adipaudayanga123@gmail.com</a></span>
+      <span class="sep">|</span>
+      <span class="contact-item"><a href="https://github.com/adipa-coding">github.com/adipa-coding</a></span>
+      <span class="sep">|</span>
+      <span class="contact-item"><a
+          href="https://www.linkedin.com/in/adipa-udayanga-32172527a/">linkedin.com/in/adipa-udayanga</a></span>
+      <span class="sep">|</span>
+      <span class="contact-item"><a href="https://adipa-coding.github.io">adipa-coding.github.io</a></span>
+    </div>
+  </header>
+
+  <section class="section">
+    <h2 class="section-title">Profile</h2>
+    <p class="summary">
+      Detail-oriented Data Science undergraduate at SLIIT with a Diploma in IT (3.75 GPA) and hands-on experience in
+      structured text preprocessing and quality assurance. Proficient in Python, SQL, R, Java, JavaScript, C/C#,
+      relational &amp; NoSQL databases (MySQL, PostgreSQL, MSSQL, SQLite, MongoDB), and frameworks including Spring
+      Boot, React.js, Next.js, and R Shiny. Seeking an entry-level or internship opportunity as a
+      <strong>Data Analyst</strong> or <strong>Data Engineer</strong> to contribute reliable data processing, analytical
+      thinking, and clean technical execution.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Education</h2>
+
+    <div class="edu-row">
+      <div class="edu-logo-box">
+        <img src="images/sliit-logo.png" alt="SLIIT logo">
+      </div>
+      <div class="edu-content">
+        <div class="entry-head">
+          <div class="entry-title">B.Sc. (Hons) in Information Technology – Data Science</div>
+          <div class="entry-date">2024 – Present</div>
+        </div>
+        <div class="entry-sub">Sri Lanka Institute of Information Technology (SLIIT)</div>
+        <p class="edu-details">
+          Relevant Coursework: Data Science Fundamentals, Database Systems, Data Structures &amp; Algorithms (DSA),
+          Object-Oriented Programming (OOP), and Modern Software Technologies.
+        </p>
+      </div>
+    </div>
+
+    <div class="edu-row">
+      <div class="edu-logo-box">
+        <img src="images/imbs-logo.png" alt="IMBS Green Campus logo">
+      </div>
+      <div class="edu-content">
+        <div class="entry-head">
+          <div class="entry-title">Diploma in Information Technology</div>
+          <div class="entry-date">2024 – 2025</div>
+        </div>
+        <div class="entry-sub">IMBS Green Campus</div>
+        <p class="edu-details">
+          Covered programming fundamentals, OOP, databases, networking, software engineering, web engineering, and a
+          final IT project.
+        </p>
+        <span class="gpa-badge">GPA: 3.75 / 4.00</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Experience</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <div>
+          <span class="entry-title">Associate – Data Servicer</span>
+          <span class="entry-org"> · Apeiro BPO</span>
+        </div>
+        <div class="entry-date">Apr 2024 – Sep 2024</div>
+      </div>
+      <div class="entry-sub">Ambalangoda, Sri Lanka (Onsite)</div>
+      <ul class="bullets">
+        <li>Digitized scanned physical books into structured plain-text formats from OCR output by applying a strict 20+
+          rule formatting specification (paragraphing, spacing, punctuation, and layout rules).</li>
+        <li>Conducted quality assurance (QA) reviews to detect and correct OCR and formatting errors, ensuring high
+          accuracy and consistency across batches.</li>
+        <li>Followed standardized document-processing workflows to deliver clean, reliably formatted text outputs within
+          project deadlines.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">chessBuild – Chess Move Analyzer</div>
+        <div class="entry-date">2026</div>
+      </div>
+      <div class="project-meta"><strong>Tech:</strong> Python, Stockfish, Git · <a
+          href="https://github.com/adipa-coding/chess-move-tool">github.com/adipa-coding/chess-move-tool</a></div>
+      <ul class="bullets">
+        <li>Built a Python tool that analyzes player chess moves using the Stockfish engine, evaluating board positions
+          and recommending optimal moves.</li>
+        <li>Practiced integrating an external engine workflow with version-controlled Python code.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Personal Portfolio &amp; Technical Blog</div>
+        <div class="entry-date">2026</div>
+      </div>
+      <div class="project-meta"><strong>Tech:</strong> Jekyll, HTML, CSS, JavaScript, GitHub Pages · <a
+          href="https://adipa-coding.github.io">adipa-coding.github.io</a></div>
+      <ul class="bullets">
+        <li>Designed and deployed a responsive static portfolio site from scratch with dark/light mode, structured YAML
+          data files, and automated GitHub Pages hosting.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Technical Skills</h2>
+    <table class="skills-table">
+      <tr>
+        <td class="skill-cat">Languages</td>
+        <td class="skill-list">Python, SQL, R, Java, JavaScript, C, C#, HTML &amp; CSS</td>
+      </tr>
+      <tr>
+        <td class="skill-cat">Databases</td>
+        <td class="skill-list">MySQL, PostgreSQL, MS SQL Server (MSSQL), SQLite, MongoDB (NoSQL), ER Modeling &amp; Normalization</td>
+      </tr>
+      <tr>
+        <td class="skill-cat">Data &amp; Core CS</td>
+        <td class="skill-list">Pandas, NumPy, Data Wrangling, JSON, Structured Text Preprocessing, Data Quality Assurance (QA), DSA, OOP</td>
+      </tr>
+      <tr>
+        <td class="skill-cat">Frameworks &amp; Libraries</td>
+        <td class="skill-list">Spring Boot, React.js, Next.js, R Shiny, Jekyll</td>
+      </tr>
+      <tr>
+        <td class="skill-cat">Tools &amp; Platforms</td>
+        <td class="skill-list">Git &amp; GitHub, GitHub Pages, VS Code, Linux / CLI</td>
+      </tr>
+    </table>
+  </section>
+
+</body>
+
+</html>
