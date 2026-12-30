@@ -1,0 +1,19 @@
+# Jekyll build output and cache
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Ruby & Bundler dependencies
+vendor/
+.bundle/
+
+# Optional: Ignore Gemfile.lock if you don't want to pin exact dependency versions
+# (Keep it committed if you are using GitHub Actions for consistent builds)
+# Gemfile.lock
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
