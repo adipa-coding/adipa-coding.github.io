@@ -1,19 +1,19 @@
-# Site settings — edit these with your own details!
+
 title: "Adipa"
 tagline: "Developer, Builder & Curious Mind"
 description: "The web around me. Welcome to my portfolio, projects, notes, and interests."
 url: "https://adipa-coding.github.io"
-baseurl: "" # Leave empty for username.github.io sites
+baseurl: "" 
 
 author:
   name: "Adipa Udayanga"
-  role: "Software Developer, Data Engineer" # Change this to your role or "CS Student", etc.
+  role: "Software Developer, Data Engineer" 
   location: "Colombo, Sri Lanka"
   phone: "+94769714006"
   email: "adipaudayanga123@gmail.com"
   github: "adipa-coding"
-  linkedin: "adipa-udayanga-32172527a" # Add your LinkedIn username (e.g. "your-name") or leave blank
-  twitter: "AdipaIsHere"  # Optional
+  linkedin: "adipa-udayanga-32172527a" 
+  twitter: "AdipaIsHere"  
 
 # Collections (lets each project have its own page!)
 collections:
