@@ -13,7 +13,7 @@ permalink: /resume/
   <h2>Experience</h2>
   <div class="timeline">
     {% for job in site.data.experience.work %}
-      <div class="timeline-item{% if job.logo %} has-logo{% endif %}">
+      <div class="timeline-item{% if job.logo %} has-logo{% endif %}{% if job.theme %} theme-{{ job.theme }}{% endif %}">
         {% if job.logo %}
           <div class="edu-logo-box">
             <img src="{{ job.logo | relative_url }}" alt="{{ job.company }} logo">
@@ -44,7 +44,7 @@ permalink: /resume/
   <h2>Education</h2>
   <div class="timeline">
     {% for edu in site.data.experience.education %}
-      <div class="timeline-item{% if edu.logo %} has-logo{% endif %}">
+      <div class="timeline-item{% if edu.logo %} has-logo{% endif %}{% if edu.theme %} theme-{{ edu.theme }}{% endif %}">
         {% if edu.logo %}
           <div class="edu-logo-box">
             <img src="{{ edu.logo | relative_url }}" alt="{{ edu.school }} logo">
